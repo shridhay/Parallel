@@ -14,7 +14,7 @@ https://utahstories.com/2019/04/utah-entrepreneur-challenge-2019-utahs-best-coll
 
 Slidedeck:
 
-https://docs.google.com/presentation/d/1IdlHljIv8aFnYaxJd1MycJ2CHJmw9MGiOCSqqZySRo/edit?usp=sharing
+[https://docs.google.com/presentation/d/1IdlHljIv8aFnYaxJd1MycJ2CHJmw9MGiOCSqqZySRo/edit?usp=sharing](https://docs.google.com/presentation/d/1IdlHljI-v8aFnYaxJd1MycJ2CHJmw9MGiOCSqqZySRo/edit?usp=sharing)
 
 Presentation Business Plan:
 
