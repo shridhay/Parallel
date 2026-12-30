@@ -6,9 +6,9 @@ Today, I am developing Parallel to be the best app it can be. I am connecting wi
 
 News Articles:
 
-https://jordandistrict.org/2019/03/bingham-high-entrepreneur-competes-in u-of-u-state-finals/
+https://jordandistrict.org/2019/03/bingham-high-entrepreneur-competes-in-u-of-u-state-finals/
 
-https://www.southjordanjournal.com/2019/07/02/202790/bingham-high graduate-looking-to-solve-downtown-parking-issues
+https://www.southjordanjournal.com/2019/07/02/202790/bingham-high-graduate-looking-to-solve-downtown-parking-issues
 
 https://utahstories.com/2019/04/utah-entrepreneur-challenge-2019-utahs best-collegiate-and-high-school-entrepreneurs-compete-for-cash-and prizes/
 
@@ -20,4 +20,4 @@ v8aFnYaxJd1MycJ2CHJmw9MGiOCSqqZySRo/edit?usp=sharing
 
 Presentation Business Plan:
 
-https://drive.google.com/file/d/1E7F6T54ZaEBJ1jrRm8HoaYWx6PiECvVT/view ?usp=sharing
+https://drive.google.com/file/d/1E7F6T54ZaEBJ1jrRm8HoaYWx6PiECvVT/view?usp=sharing
