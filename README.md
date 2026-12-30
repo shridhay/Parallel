@@ -10,7 +10,7 @@ https://jordandistrict.org/2019/03/bingham-high-entrepreneur-competes-in-u-of-u-
 
 https://www.southjordanjournal.com/2019/07/02/202790/bingham-high-graduate-looking-to-solve-downtown-parking-issues
 
-https://utahstories.com/2019/04/utah-entrepreneur-challenge-2019-utahs best-collegiate-and-high-school-entrepreneurs-compete-for-cash-and prizes/
+https://utahstories.com/2019/04/utah-entrepreneur-challenge-2019-utahs-best-collegiate-and-high-school-entrepreneurs-compete-for-cash-and prizes/
 
 Slidedeck:
 
